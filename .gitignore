@@ -1,0 +1,21 @@
+# ROS 2 build directories
+build/
+install/
+log/
+
+# Temporary and diagnostic dumps
+diagnostics_*/
+*.gv
+*.pdf
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*~
